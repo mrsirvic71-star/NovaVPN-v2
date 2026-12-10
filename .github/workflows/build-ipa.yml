@@ -39,7 +39,7 @@ permissions:
 jobs:
   ipa:
     name: macOS IPA
-    runs-on: macos-latest
+    runs-on: macos-15
     timeout-minutes: 90
     env:
       CONFIGURATION: ${{ github.event.inputs.configuration || 'Release' }}
